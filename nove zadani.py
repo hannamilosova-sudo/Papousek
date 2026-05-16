@@ -1,0 +1,7 @@
+print("Zadej jmeno:" )
+jmeno = input()
+print("Zadej prijmeni:")
+přijmeni = input()
+print("Zadej svůj věk:")
+věk = int(input())
+print(jmeno.upper(),přijmeni.upper(),"\nZa rok ti bude",věk+1,"let.")

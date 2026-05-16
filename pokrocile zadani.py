@@ -1,0 +1,5 @@
+print("Zadej delší slovo:")
+dslovo = len(input())
+print("Zadej krátši slovo:")
+kslovo = len(input())
+print("Slova se liší délkou o",dslovo-kslovo,"znaků")

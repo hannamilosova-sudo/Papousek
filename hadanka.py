@@ -11,3 +11,4 @@ while tip != tajne_cislo:
 
 
 print("Gratuluji! Uhodla jsi to!")
+
